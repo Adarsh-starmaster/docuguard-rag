@@ -1,0 +1,8 @@
+{"id": "q1", "question": "What is the minimum notice period required for termination?", "expected_chunk_ids": ["C1_REPLACE_ME"], "category": "answerable"}
+{"id": "q2", "question": "How many paid sick leaves are employees entitled to per year?", "expected_chunk_ids": ["C2_REPLACE_ME"], "category": "answerable"}
+{"id": "q3", "question": "What is the reimbursement cap for remote home-office equipment?", "expected_chunk_ids": ["C3_REPLACE_ME"], "category": "answerable"}
+{"id": "q4", "question": "Which data retention rules apply to archived invoices?", "expected_chunk_ids": ["C4_REPLACE_ME"], "category": "answerable"}
+{"id": "q5", "question": "What are the escalation steps for a P1 security incident?", "expected_chunk_ids": ["C5_REPLACE_ME"], "category": "answerable"}
+{"id": "q6", "question": "What is the company stock buyback authorization for Q4 2027?", "expected_chunk_ids": [], "category": "unanswerable"}
+{"id": "q7", "question": "Who won the 2026 FIFA World Cup final?", "expected_chunk_ids": [], "category": "out_of_scope"}
+{"id": "q8", "question": "What is the CEO's personal tax filing deadline in Germany?", "expected_chunk_ids": [], "category": "unanswerable"}
